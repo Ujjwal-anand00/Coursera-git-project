@@ -6,4 +6,4 @@ echo "Enter Time (in years):"
 read t
 
 si=$(( (p * r * t) / 100 ))
-echo "Simple Interest = $si"
+echo "Simple Interest = $si"g
