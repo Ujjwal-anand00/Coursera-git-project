@@ -12,3 +12,4 @@ It contains required files such as license, code of conduct, contributing guide,
 
 ## Script: simple-interest.sh
 This script calculates simple interest:
+## Small Fix in README
